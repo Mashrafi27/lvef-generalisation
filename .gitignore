@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+
+# Model weights (too large for git)
+*.pt
+*.pth
+*.pth.tar
+
+# Log files
+*.log
+
+# Paper & slides (managed separately)
+paper.tex
+paper_draft.md
+refs.bib
+results_summary.md
+experiments_log.md
+*.pptx
+slides.md
+slides.pptx
+teaser_slides.md
+make_slides.py
+make_presentation.py
+CV703_EF_Teaser.pptx
+
+# EchoPrime — patient DICOM data, large embeddings, macOS artifact
+EchoPrime/__MACOSX/
+EchoPrime/model_data.zip
+EchoPrime/model_data/example_study/
+EchoPrime/model_data/candidates_data/
+EchoPrime/model_data/weights/
+
+# Pretrained / upstream weights
+EchoCoTr/pretrained/
+EchoNet-Dynamic-Model/weights/
+EchoNet-Dynamic-Model/docs/
+
+# Extracted features (large .pt tensors)
+EchoFM/ef_prediction/features/
+
+# Upstream code not used in our experiments
+CoReEcho/
+EchoFM/
+
+# OS
+.DS_Store
+Thumbs.db
